@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aruna - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.crossorigin.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Karla:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="top"></div>
+    
+    <!-- Header with Navigation -->
+    <header>
+        <h1 class="logo">Aruna</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="profile-image-wrapper">
+                <img src="./images/photo.jpg" alt="Aruna's profile picture" class="profile-image">
+                <div class="image-decoration"></div>
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">Aruna</h2>
+                <p class="about-text">
+                    I am a beginner web developer skilled in HTML, CSS and JavaScript.
+                    I enjoy building simple and responsive websites that bring ideas to life
+                    through clean code and creative design.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">
+                <div class="skill-icon">
+                    <img src="html_finalprojimages/html.svg" alt="HTML icon">
+                </div>
+                <p class="skill-name">HTML</p>
+            </div>
+
+            <div class="skill">
+                <div class="skill-icon">
+                    <img src="html_finalprojimages/css.svg" alt="CSS icon">
+                </div>
+                <p class="skill-name">CSS</p>
+            </div>
+
+            <div class="skill">
+                <div class="skill-icon">
+                    <img src="html_finalprojimages/js.svg" alt="JavaScript icon">
+                </div>
+                <p class="skill-name">JavaScript</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Projects</h2>
+        <ul class="projects-list">
+            <li class="project-item">Personal Portfolio Website</li>
+            <li class="project-item">Simple Calculator using JavaScript</li>
+            <li class="project-item">To-Do List Web App</li>
+        </ul>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendations" class="recommendations-section">
+        <h2 class="section-title">Recommendations</h2>
+        
+        <ul id="recList" class="recommendations-list">
+            <li class="rec-item">Aruna is a fast learner.</li>
+            <li class="rec-item">She shows dedication towards learning.</li>
+            <li class="rec-item">She has good problem-solving skills.</li>
+        </ul>
+
+        <div class="rec-form">
+            <input type="text" id="newRec" placeholder="Add your recommendation..." class="rec-input">
+            <button onclick="addRecommendation()" class="rec-button">Submit</button>
+        </div>
+    </section>
+
+    <!-- Home Icon -->
+    <a href="#top" class="home-icon" title="Back to top">🏠</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
